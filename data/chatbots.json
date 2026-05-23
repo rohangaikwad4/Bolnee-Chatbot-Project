@@ -1,0 +1,20 @@
+[
+  {
+    "id": "bot_f2af767e-cc35-4d73-8176-ffddd62fb431",
+    "userId": "user_f81c6f45",
+    "name": "shoemart",
+    "createdAt": "2026-05-18T06:38:25.250Z"
+  },
+  {
+    "id": "bot_2d4071a5-51f7-44ce-b675-9bb3b7103180",
+    "userId": "user_3c39c715",
+    "name": "shoemart",
+    "createdAt": "2026-05-18T10:02:19.607Z"
+  },
+  {
+    "id": "bot_59a79c3f-38eb-443a-9e29-9c4025541ff1",
+    "userId": "user_3c39c715",
+    "name": "demo",
+    "createdAt": "2026-05-19T14:01:41.177Z"
+  }
+]
